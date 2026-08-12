@@ -1,0 +1,109 @@
+* {
+
+}
+
+:root {
+    --my-padding: 1rem;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.container li {
+    list-style-type: none;
+}
+
+.col20 {
+    width: 20%;
+    padding: var(--my-padding);
+}
+
+.col20 img {
+    max-width: 100%;
+}
+
+.col80 {
+    padding: var(--my-padding);
+    width: 80%;
+}
+
+.col80 > button {
+    list-style-type: none;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+.rating {
+    list-style-type: none;
+    padding: 0;
+}
+
+.tick-rate {
+    color: pink;
+}
+
+.no-tick-rate {
+    color: pink;
+}
+
+.rvform textarea {
+    width: 100%;
+    height: 4rem;
+    padding: 1rem;
+}
+
+.cmt {
+    background-color: pink;
+    color:black;
+    border: 1px solid red;
+    padding: 0.6rem;
+    ;
+}
+
+.sb {
+    background: linear-gradient(to left bottom, white 0%, white 45%, blue 55%);
+}
+
+.sb::after {
+    content: " ";
+    border-width: 0.1rem;
+    border-color: pink;
+    border-style: solid;
+    display: block;
+    margin-top: 0.4rem;
+}
+
+.comments {
+    list-style-type: none;
+    padding: 0;
+}
+
+.comment {
+    border: 1px solid black;
+    border-radius: 1rem;
+    margin: 1rem;
+    background-color: rgb(245, 219, 222);
+    padding: var(--my-padding);
+}
+
+.col10 {
+    width: 10%;
+}
+
+.col10 img {
+    width: 100%;
+    border-radius: 50%;
+}
+
+.col90 {
+    width: 90%;
+    padding: var(--my-padding);
+}
+
+.comment p {
+    font-style: italic;
+}
