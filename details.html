@@ -5,9 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Chi tiet sach</title>
     <link href="css/book.css" rel="stylesheet" />
+    <link href="css/forum.css" rel="stylesheet" />
     <link href="css/details.css" rel="stylesheet" />
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" rel="stylesheet" />
     <link href="images/logo.png" rel="shortcut icon" />
+    <script src="details.js" defer></script>
 </head>
 <body>
     <header>
@@ -29,7 +31,16 @@
     </header>
 
     <section class="container flex">
-        <div class="col20"> <img src="images/copy.webp" alt="book"></div>
+        <div class="col20">
+            <img src="images/copy.webp" alt="book">
+            <div class="thumbs flex1">
+                <div class=""><img src="images/audi.png" alt="Audi"></div>
+                <div class=""><img src="images/t01.png" alt="Book"></div>
+                <div class=""><img src="images/t02.png" alt="Book"></div>
+                <div class=""><img src="images/t03.png" alt="Book"></div>
+                <div class=""><img src="images/t04.png" alt="Book"></div>
+            </div>
+        </div>
         <div class="col80">
             <h2>Thiet Ke Web</h2>
             <h3>Gia: 40.000 VND</h3>
@@ -92,7 +103,7 @@
 
     <section class="rv container">
         <div class="rvform">
-            <textarea name="" id="" placeholder="Nhap binh luan... "></textarea>
+            <textarea name="" id="" placeholder="Nhap binh luan... " id="comment-content"></textarea>
             <div>
                 <button class="cmt"><i class="fa-solid fa-comment"></i> Them Binh Luan</button>
             </div>

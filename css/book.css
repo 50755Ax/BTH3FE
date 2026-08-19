@@ -12,7 +12,7 @@
 }
 
 .menu {
-    background: linear-gradient(white, blue 70%);
+    background: linear-gradient(white, rgb(148, 19, 41) 70%);
     list-style-type: none;
     padding: 0;
     margin: 0;
@@ -67,11 +67,11 @@
 }
 
 .btnok {
-    background-color: rgb(247, 180, 191);
+    background-color: rgb(255, 220, 226);
 }
 
 .btninfo {
-    background-color: rgb(248, 98, 123);
+    background-color: rgb(253, 137, 157);
 }
 
 .submenu::after {
@@ -109,18 +109,17 @@
 
 .close {
     position: absolute;
-    top: 1.5rem;
-    right: 1.2rem;
     text-decoration: none;
-    color: blue;
-    font-size: 1.2rem;
+    right: 1rem;
+    top: 1rem;
+    font-size: 1.5rem;
     font-weight: bold;
-    color: brown;
+    color: red;
 }
 
 /* CSS FOOTER  */
 footer {
-    background: linear-gradient(blue, white, blue);
+    background: linear-gradient(rgb(148, 19, 41), white, rgb(148, 19, 41));
     padding: 2rem;
     overflow: hidden;
 }
